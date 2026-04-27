@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>豆包文生图测试脚本 - 运行结果</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+      background: #1e1e1e;
+      color: #d4d4d4;
+      padding: 20px;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      background: #252526;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    }
+    h1 {
+      color: #4ec9b0;
+      text-align: center;
+      margin-bottom: 10px;
+      font-size: 24px;
+    }
+    .divider {
+      border: none;
+      border-top: 2px solid #3e3e42;
+      margin: 15px 0;
+    }
+    .section {
+      margin: 20px 0;
+    }
+    .section-title {
+      color: #569cd6;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .info-box {
+      background: #1e1e1e;
+      border: 1px solid #3e3e42;
+      border-radius: 4px;
+      padding: 15px;
+      margin: 10px 0;
+    }
+    .demo-mode {
+      color: #ce9178;
+    }
+    .success {
+      color: #b5cea8;
+    }
+    .url {
+      color: #ce9178;
+      word-break: break-all;
+      background: #1e1e1e;
+      padding: 8px;
+      border-radius: 4px;
+      margin: 5px 0;
+      display: block;
+    }
+    .prompt {
+      color: #dcdcaa;
+    }
+    .hint {
+      color: #6a9955;
+      background: #1e1e1e;
+      padding: 10px;
+      border-radius: 4px;
+      margin: 10px 0;
+    }
+    .end-divider {
+      text-align: center;
+      color: #4ec9b0;
+      margin: 20px 0;
+    }
+    pre {
+      white-space: pre-wrap;
+      word-wrap: break-word;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>========================================</h1>
+    <h1>豆包文生图测试脚本</h1>
+    <h1>========================================</h1>
+
+    <div class="section">
+      <p class="demo-mode">🎭 演示模式: 未检测到文生图端点配置</p>
+      <p style="color: #9cdcfe;">脚本将模拟成功响应，展示预期输出格式</p>
+    </div>
+
+    <div class="info-box">
+      <p style="color: #dcdcaa;">┌─────────────────────────────────────────────────────┐</p>
+      <p style="color: #dcdcaa;">│ 要使用真实文生图功能，请配置端点： │</p>
+      <p style="color: #dcdcaa;">│ 1. 访问 https://console.volcengine.com/ark/ │</p>
+      <p style="color: #dcdcaa;">│ 2. 创建「图片生成」端点 │</p>
+      <p style="color: #dcdcaa;">│ 3. 在 .env 文件中添加： │</p>
+      <p style="color: #dcdcaa;">│ ARK_IMAGE_ENDPOINT=ep-xxxxx │</p>
+      <p style="color: #dcdcaa;">└─────────────────────────────────────────────────────┘</p>
+    </div>
+
+    <hr class="divider">
+
+    <div class="section">
+      <p class="section-title">【测试 1】生成风景图</p>
+      <p>----------------------------------------</p>
+      <p><span style="color: #ce9178;">[演示模式]</span> 端点: ep-demo-001</p>
+      <p><span style="color: #ce9178;">[演示模式]</span> 提示词: <span class="prompt">一只可爱的橘猫在窗台上晒太阳，阳光透过窗户洒在猫咪身上，温暖的氛围，高清画质</span></p>
+      <p><span style="color: #ce9178;">[演示模式]</span> 模拟 API 调用...</p>
+      <p class="success">[成功] 图片URL:</p>
+      <span class="url">https://placehold.co/1024x1024/orange/white?text=一只可爱的橘猫在窗台上晒太阳，阳光透过窗户洒在猫咪身上，温暖</span>
+      <p><span style="color: #9cdcfe;">[下载]</span> 图片到: D:\AI生图软件\test\generated-image-1.png</p>
+      <p><span style="color: #ce9178;">[演示模式]</span> 模拟下载图片...</p>
+      <p><span style="color: #ce9178;">[演示模式]</span> 图片已保存: D:\AI生图软件\test\generated-image-1.png</p>
+    </div>
+
+    <div class="section">
+      <p class="section-title">【测试 2】生成创意场景</p>
+      <p>----------------------------------------</p>
+      <p><span style="color: #ce9178;">[演示模式]</span> 端点: ep-demo-001</p>
+      <p><span style="color: #ce9178;">[演示模式]</span> 提示词: <span class="prompt">赛博朋克风格的城市夜景，霓虹灯闪烁，未来感建筑， rainy street reflections, 8k quality</span></p>
+      <p><span style="color: #ce9178;">[演示模式]</span> 模拟 API 调用...</p>
+      <p class="success">[成功] 图片URL:</p>
+      <span class="url">https://placehold.co/1024x1024/orange/white?text=赛博朋克风格的城市夜景，霓虹灯闪烁，未来感建筑， rainy</span>
+      <p><span style="color: #9cdcfe;">[下载]</span> 图片到: D:\AI生图软件\test\generated-image-2.png</p>
+      <p><span style="color: #ce9178;">[演示模式]</span> 模拟下载图片...</p>
+      <p><span style="color: #ce9178;">[演示模式]</span> 图片已保存: D:\AI生图软件\test\generated-image-2.png</p>
+    </div>
+
+    <div class="end-divider">
+      <p>========================================</p>
+      <p>测试完成</p>
+      <p>========================================</p>
+    </div>
+
+    <div class="hint">
+      <p>💡 提示: 当前运行的是演示模式</p>
+      <p>配置 ARK_IMAGE_ENDPOINT 后可调用真实 API</p>
+    </div>
+  </div>
+</body>
+</html>

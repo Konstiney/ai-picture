@@ -1,0 +1,18 @@
+{
+  "name": "doubao-text-generation",
+  "version": "1.0.0",
+  "description": "豆包文生文 TypeScript 脚本",
+  "main": "test/gentext.ts",
+  "scripts": {
+    "dev": "tsx test/gentext.ts",
+    "build": "tsc"
+  },
+  "keywords": ["doubao", "volcengine", "ai", "text-generation"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
